@@ -1,0 +1,19 @@
+spring:
+  profiles:
+    active: dev
+  main:
+    allow-circular-references: true
+  application:
+    name: notesapp
+  mongodb:
+    uri: mongodb+srv://${MONGO_USERNAME}:${MONGO_PASSWORD}@aribadev1217.odfbw2z.mongodb.net/${MONGO_DBNAME}
+server:
+  port: 8080
+api:
+  version: v1
+  base-path: /api/v1
+security:
+  jwt:
+    secret: ${JWT_SECRET_KEY}
+app:
+  jwtRefreshExpirationMs: 86400000
